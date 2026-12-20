@@ -55,4 +55,4 @@ if st.button("Drepression Predictor"):
     if prediction[0] == "Yes" or prediction[0] == 1:
         st.error("🔴 Depressed")
     else:
-        st.success("🟢 All Okay")}
+        st.success("🟢 All Okay")
