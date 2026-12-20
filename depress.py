@@ -49,7 +49,7 @@ if st.button("Drepression Predictor"):
     ]])
 
     # Predict
-    prediction = model.predict()
+    prediction = model.predict(input_data)
 
     # Display Result
     if prediction[0] == "Yes" or prediction[0] == 1:
