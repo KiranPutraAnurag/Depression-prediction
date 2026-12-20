@@ -1,2 +1,4 @@
-import pandas, numpy, matplotlib.pyplot, seaborn, joblib, decision tree, 
-create app.py for frontend 
+streamlit
+joblib
+numpy
+scikit-learn
